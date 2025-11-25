@@ -1,0 +1,2 @@
+LibraryItem.Borrowable
+PERPUSTAKAAN.Borrowable
